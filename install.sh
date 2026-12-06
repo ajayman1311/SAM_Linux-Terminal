@@ -8,7 +8,7 @@ cp sam_linux /usr/local/bin/sam_linux
 cp sam_term /usr/local/bin/sam_term
 chmod +x /usr/local/bin/sam_linux /usr/local/bin/sam_term
 
-# 2. System-trusted applications folder mein .desktop file banayein (No Untrusted Warning)
+# 2. System-trusted applications folder 
 tee /usr/share/applications/sam-terminal.desktop > /dev/null << 'DESKTOP'
 [Desktop Entry]
 Version=1.0
@@ -26,7 +26,6 @@ DESKTOP
 chmod 644 /usr/share/applications/sam-terminal.desktop
 update-desktop-database /usr/share/applications || true
 
-# 3. Desktop shortcut banayein aur XFCE trusted checksum mark karein
 if [ -d "$HOME/Desktop" ]; then
     cp /usr/share/applications/sam-terminal.desktop "$HOME/Desktop/"
     chmod +x "$HOME/Desktop/sam-terminal.desktop"
