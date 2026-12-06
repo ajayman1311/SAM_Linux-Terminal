@@ -3,7 +3,7 @@ set -e
 
 echo "Installing Sam Linux Terminal..."
 
-# 1. Binaries ko system PATH mein copy karein
+# 1. Copy the Binaries system PATH 
 cp sam_linux /usr/local/bin/sam_linux
 cp sam_term /usr/local/bin/sam_term
 chmod +x /usr/local/bin/sam_linux /usr/local/bin/sam_term
