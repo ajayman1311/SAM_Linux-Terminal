@@ -1,0 +1,5 @@
+sam_term
+sam_linux
+*.rec
+*.bak
+__pycache__/
